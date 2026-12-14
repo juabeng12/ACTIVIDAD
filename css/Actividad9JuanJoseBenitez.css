@@ -1,0 +1,19 @@
+body {
+
+    background-color: rgb(217, 169, 169);
+
+}
+
+#destacado {
+
+    background-color: yellow;
+    font-size: 50px;
+
+}
+
+.oferta {
+
+    font-weight: bold;
+    color: red;
+
+}
